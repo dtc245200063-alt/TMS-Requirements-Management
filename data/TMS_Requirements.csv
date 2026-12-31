@@ -1,0 +1,43 @@
+Type,ID,Title,Description,Origin_Or_Parent,Priority,Status,Release_Or_Category,Owner_Or_Actor
+NEED,NEED-01,Quản lý CTĐT và môn học,Quản lý danh mục chương trình đào tạo môn học và điều kiện tiên quyết,Phòng Đào tạo (Workshop),High,Approved,Business/User,Phòng Đào tạo
+NEED,NEED-02,Lập kế hoạch mở lớp & xếp TKB,Lập kế hoạch mở lớp học phần và xếp thời khóa biểu tự động/trực tuyến,Phòng Đào tạo (Workshop),High,Approved,Business/User,Phòng Đào tạo
+NEED,NEED-03,Đăng ký học phần trực tuyến,Hỗ trợ sinh viên đăng ký học phần trực tuyến nhanh chóng (<= 5 phút) giảm 80% xử lý thủ công,Sinh viên (Survey) & PO,Critical,Approved,Business/User,Sinh viên
+NEED,NEED-04,Tra cứu TKB & lịch thi,Cho phép sinh viên tra cứu thời khóa biểu cá nhân theo tuần và lịch thi trực tuyến,Sinh viên (Survey),High,Approved,User,Sinh viên
+NEED,NEED-05,Quản lý lớp & nhập điểm,Hỗ trợ giảng viên quản lý danh sách lớp nhập điểm và xuất bảng điểm môn học,Giảng viên (Focus Group),High,Approved,User,Giảng viên
+NEED,NEED-06,Theo dõi tiến độ & xét tốt nghiệp,Theo dõi tiến độ học tập cảnh báo học vụ và hỗ trợ xét tốt nghiệp,Phòng Đào tạo & Khảo thí,Medium,Approved,Business/User,Phòng Đào tạo
+NEED,NEED-07,Gửi email xác nhận tự động,Tự động gửi email/thông báo xác nhận sau khi đăng ký thành công hoặc thay đổi lịch,Sinh viên (Survey),Medium,Approved,User,Hệ thống TMS
+NEED,NEED-08,Tuân thủ quy chế Bộ GD&ĐT,Hệ thống phải tuân thủ quy chế đào tạo tín chỉ của Bộ GD&ĐT và lưu vết thao tác,Phòng Pháp chế (Checklist),Critical,Approved,Legal,Phòng Pháp chế
+NEED,NEED-09,Đảm bảo hiệu năng & hạ tầng,Đảm bảo hiệu năng (<= 2s với 5.000 CCU) uptime 99.5% và dùng CSDL PostgreSQL,Tech Lead & Quản trị HT,Critical,Approved,Technical,Admin
+NEED,NEED-10,Báo cáo thống kê BGH,Cung cấp báo cáo thống kê tỉ lệ đăng ký trực tuyến (90% trong 2 năm) và kết quả học tập,Ban Giám hiệu (Interview),Medium,Approved,Business,Ban Giám hiệu
+FEAT,FEAT-01,Quản lý CTĐT & Môn học,CRUD môn học khung CTĐT thiết lập môn tiên quyết/song hành,NEED-01,High,Approved,R1,Phòng ĐT
+FEAT,FEAT-02,Mở lớp & Xếp TKB,Mở lớp học phần theo kỳ gán giảng viên phòng học kiểm tra trùng lịch,NEED-02,High,Approved,R1,Phòng ĐT
+FEAT,FEAT-03,Đăng ký học phần online,Tìm kiếm lớp đăng ký/hủy lớp trực tuyến kiểm tra ràng buộc tự động,NEED-03,Critical,Approved,R1,PO / SV
+FEAT,FEAT-04,Tra cứu TKB & Lịch thi,Hiển thị TKB cá nhân theo tuần/học kỳ và lịch thi cho SV/GV,NEED-04,High,Approved,R1,Sinh viên
+FEAT,FEAT-05,Quản lý lớp & Nhập điểm,Xem danh sách lớp điểm danh nhập điểm thành phần/cuối kỳ xuất bảng điểm,NEED-05,High,Approved,R2,Giảng viên
+FEAT,FEAT-06,Theo dõi tiến độ & Xét TN,Tính ĐTB tích lũy cảnh báo học vụ kiểm tra điều kiện tốt nghiệp,NEED-06,Medium,Proposed,R3,Phòng ĐT
+FEAT,FEAT-07,Thông báo tự động (Email),Gửi email xác nhận sau khi đăng ký thành công hoặc khi TKB thay đổi,NEED-07,Medium,Approved,R1,Tech Lead
+FEAT,FEAT-08,Tuân thủ quy chế & Audit Log,Áp dụng quy tắc tín chỉ Bộ GD&ĐT và ghi nhật ký mọi thao tác điểm/đăng ký,NEED-08,Critical,Approved,R1,Pháp chế
+FEAT,FEAT-09,Tối ưu hiệu năng & Hạ tầng,Cấu hình chịu tải 5.000 CCU CSDL PostgreSQL giám sát uptime 99.5%,NEED-09,Critical,Approved,R1,Admin
+FEAT,FEAT-10,Báo cáo & Thống kê BGH,Dashboard thống kê tỉ lệ đăng ký trực tuyến phân bố điểm theo khoa/kỳ,NEED-10,Medium,Proposed,R3,BGH
+UC,UC-01,Đăng nhập & Phân quyền,Xác thực tài khoản và điều hướng theo vai trò (SV GV PĐT Admin),FEAT-08,Critical,Approved,R1,Tất cả người dùng
+UC,UC-02,Quản lý danh mục môn học & tiên quyết,Thêm/sửa/xóa môn học số tín chỉ và điều kiện tiên quyết,FEAT-01,High,Approved,R1,Phòng Đào tạo
+UC,UC-03,Mở lớp học phần,Tạo lớp học phần cho học kỳ thiết lập sĩ số tối đa,FEAT-02,High,Approved,R1,Phòng Đào tạo
+UC,UC-04,Xếp thời khóa biểu,Gán giảng viên phòng học ca học và kiểm tra xung đột lịch,FEAT-02,High,Approved,R1,Phòng Đào tạo
+UC,UC-05,Tìm kiếm & Xem lớp học phần mở,Lọc danh sách lớp theo mã môn tên môn giảng viên lịch học,FEAT-03,High,Approved,R1,Sinh viên
+UC,UC-06,Đăng ký học phần trực tuyến,Chọn lớp kiểm tra tiên quyết/trùng lịch/sĩ số và lưu đăng ký,FEAT-03,Critical,Approved,R1,Sinh viên
+UC,UC-07,Hủy / Rút học phần đã đăng ký,Hủy đăng ký trong thời hạn cho phép giải phóng sĩ số lớp,FEAT-03,High,Approved,R1,Sinh viên
+UC,UC-08,Xem thời khóa biểu cá nhân theo tuần,Hiển thị TKB dạng lưới theo tuần phòng học và giảng viên,FEAT-04,High,Approved,R1,Sinh viên
+UC,UC-09,Gửi email xác nhận đăng ký,Tự động gửi email chi tiết các môn đã đăng ký thành công,FEAT-07,Medium,Approved,R1,Hệ thống TMS
+UC,UC-10,Xem danh sách lớp giảng dạy,Tra cứu danh sách sinh viên đã đăng ký vào lớp phụ trách,FEAT-05,Medium,Approved,R2,Giảng viên
+UC,UC-11,Nhập điểm học phần,Nhập điểm quá trình điểm thi và lưu nháp/chốt bảng điểm,FEAT-05,High,Approved,R2,Giảng viên
+UC,UC-12,Xuất bảng điểm môn học,Kết xuất bảng điểm chính thức ra định dạng PDF/Excel có chữ ký số,FEAT-05,High,Approved,R2,Giảng viên
+UC,UC-13,Xét cảnh báo học vụ & tốt nghiệp,Tổng hợp tín chỉ tích lũy GPA và xuất danh sách đạt chuẩn,FEAT-06,Medium,Proposed,R3,Phòng Đào tạo
+UC,UC-14,Xem báo cáo thống kê đào tạo,Xem biểu đồ tỉ lệ đăng ký trực tuyến và kết quả học tập,FEAT-10,Medium,Proposed,R3,Ban Giám hiệu
+SUPL,SUPL-01,Thời gian phản hồi & Chịu tải,Phản hồi <= 2 giây với 5.000 người dùng đồng thời (CCU) khi đăng ký môn,FEAT-09,Critical,Approved,Performance,Admin
+SUPL,SUPL-02,Tính sẵn sàng hệ thống,Uptime >= 99.5% trong giờ hành chính (07:00-18:00) và tuần đăng ký môn,FEAT-09,Critical,Approved,Reliability,Admin
+SUPL,SUPL-03,Tính dễ sử dụng cho SV mới,Sinh viên năm nhất hoàn thành đăng ký trong <= 5 phút không cần hướng dẫn,FEAT-03,High,Approved,Usability,PO / SV
+SUPL,SUPL-04,Ràng buộc Cơ sở dữ liệu,Hệ thống bắt buộc sử dụng PostgreSQL làm CSDL chính,FEAT-09,Critical,Approved,+ (Technical),Admin
+SUPL,SUPL-05,Tuân thủ quy chế Bộ GD&ĐT,Logic tính tín chỉ thang điểm 10/4 và xét tốt nghiệp tuân thủ quy chế Bộ GD&ĐT,FEAT-08,Critical,Approved,+ (Legal),Pháp chế
+SUPL,SUPL-06,Bảo mật & Phân quyền (RBAC),Mã hóa mật khẩu HTTPS/TLS 1.3 kiểm soát truy cập theo vai trò,FEAT-08,Critical,Approved,+ (Security),Admin
+SUPL,SUPL-07,Lưu vết thao tác (Audit Log),Ghi nhận lịch sử thay đổi điểm và đăng ký (ai lúc nào giá trị cũ/mới),FEAT-08,High,Approved,Supportability,Pháp chế
+SUPL,SUPL-08,Sao lưu & Khôi phục dữ liệu,Tự động backup CSDL hàng ngày RPO <= 24h RTO <= 4h,FEAT-09,High,Approved,Reliability,Admin
