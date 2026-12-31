@@ -1,0 +1,18 @@
+name: "3. Use Case (UC)"
+description: "Đặc tả chi tiết một Use Case chức năng thuộc FEAT"
+title: "[UC-XX] <Tên Use Case>"
+labels: ["type:uc", "status:proposed"]
+body:
+  - type: input
+    id: uc_meta
+    attributes:
+      label: "Mã UC, FEAT nguồn & Actor chính"
+      placeholder: "Ví dụ: UC-15 | FEAT-03 | Actor: Sinh viên"
+    validations:
+      required: true
+  - type: textarea
+    id: flow
+    attributes:
+      label: "Mô tả ngắn & Luồng chính / Ngoại lệ"
+    validations:
+      required: true

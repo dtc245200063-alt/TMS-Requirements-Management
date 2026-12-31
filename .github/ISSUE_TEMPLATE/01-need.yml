@@ -1,0 +1,37 @@
+name: "1. Stakeholder Need (NEED)"
+description: "Đề xuất hoặc ghi nhận một nhu cầu mới từ Stakeholder (bắt buộc có Origin)"
+title: "[NEED-XX] <Tên nhu cầu ngắn gọn>"
+labels: ["type:need", "status:proposed"]
+body:
+  - type: input
+    id: need_id
+    attributes:
+      label: "Mã NEED"
+      placeholder: "Ví dụ: NEED-11"
+    validations:
+      required: true
+  - type: input
+    id: origin
+    attributes:
+      label: "Origin (Nguồn gốc / Stakeholder)"
+      placeholder: "Ví dụ: Phòng Đào tạo (Workshop) / Sinh viên (Survey)"
+    validations:
+      required: true
+  - type: dropdown
+    id: priority
+    attributes:
+      label: "Mức độ ưu tiên (Priority)"
+      options:
+        - Critical
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: "Mô tả nhu cầu & Lý do nghiệp vụ (Rationale)"
+      placeholder: "Mô tả chi tiết nhu cầu và lý do..."
+    validations:
+      required: true

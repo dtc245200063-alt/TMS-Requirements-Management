@@ -1,0 +1,36 @@
+name: "2. Feature (FEAT)"
+description: "Đặc tả một tính năng (Feature) được phân rã từ NEED"
+title: "[FEAT-XX] <Tên tính năng>"
+labels: ["type:feat", "status:proposed"]
+body:
+  - type: input
+    id: feat_id
+    attributes:
+      label: "Mã FEAT & Nguồn NEED"
+      placeholder: "Ví dụ: FEAT-11 (Liên kết: NEED-03)"
+    validations:
+      required: true
+  - type: dropdown
+    id: release
+    attributes:
+      label: "Release dự kiến"
+      options:
+        - R1
+        - R2
+        - R3
+    validations:
+      required: true
+  - type: dropdown
+    id: complexity
+    attributes:
+      label: "Độ phức tạp (Complexity)"
+      options:
+        - Low
+        - Medium
+        - High
+  - type: textarea
+    id: description
+    attributes:
+      label: "Mô tả tính năng"
+    validations:
+      required: true

@@ -1,0 +1,23 @@
+name: "4. Supplementary / NFR (SUPL)"
+description: "Đặc tả yêu cầu phi chức năng theo mô hình FURPS+"
+title: "[SUPL-XX] <Tên yêu cầu phi chức năng>"
+labels: ["type:supl", "status:proposed"]
+body:
+  - type: dropdown
+    id: furps
+    attributes:
+      label: "Phân loại FURPS+"
+      options:
+        - Performance
+        - Reliability
+        - Usability
+        - Supportability
+        - "+ (Technical / Legal / Security Constraint)"
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: "Mô tả chi tiết & Tiêu chí nghiệm thu (Acceptance Criteria)"
+    validations:
+      required: true
